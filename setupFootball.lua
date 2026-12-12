@@ -19,7 +19,7 @@ end)
 while true do
     local football = workspace:FindFirstChild("Football")
     if football and football:FindFirstChild("Hitbox") then
-        football.Hitbox.Size = Vector3.new(15, 15, 15)
+        football.Hitbox.Size = Vector3.new(12, 12, 12)
     end
     task.wait()
 end
